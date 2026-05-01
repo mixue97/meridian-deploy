@@ -1,0 +1,12 @@
+# secrets - jangan PERNAH commit
+.env
+*.env
+configs/.env
+configs/*.local.json
+
+# logs
+*.log
+/tmp/meridian-monitor.log
+
+# state
+.meridian-monitor/
